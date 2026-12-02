@@ -80,7 +80,7 @@ Orienté *back-end, données et automatisation*, j'ai réalisé Pricing Intel, u
 #section("Expérience professionnelle")
 
 #entry("Développeur alternant, équipe Pricing", "Norauto International", "Sept. 2025 – Août 2026")[
-  Veille tarifaire concurrentielle pour les business units France, Belgique, Espagne, Italie et Portugal (équipe de 7).
+  Veille tarifaire concurrentielle pour de nombreuses business units réparties dans 5 pays (équipe de 7).
   - Conception et maintenance de pipelines de web scraping pour le monitoring des prix concurrents (C\#, XML, XPath, JavaScript, TypeScript)
   - Nettoyage et traitement des données via procédures stockées SQL Server : détection de deltas et d'anomalies, analyse temporelle
   - Migration progressive des flux de données vers Snowflake (DBT) ; fiabilisation de la collecte via un parc de proxies et VPN (Bash, crontab)

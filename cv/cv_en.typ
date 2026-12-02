@@ -80,7 +80,7 @@ Focused on *back end, data and automation*, I built Pricing Intel, a personal pr
 #section("Professional experience")
 
 #entry("Work-study developer, Pricing team", "Norauto International", "Sept. 2025 – Aug. 2026")[
-  Competitive price intelligence for the French, Belgian, Spanish, Italian and Portuguese business units (team of 7).
+  Competitive price intelligence for numerous business units spread across 5 countries (team of 7).
   - Design and maintenance of web scraping pipelines for competitor price monitoring (C\#, XML, XPath, JavaScript, TypeScript)
   - Data cleaning and processing through SQL Server stored procedures: delta and anomaly detection, time-series analysis
   - Progressive migration of data flows to Snowflake (DBT); hardening of the collection with a proxy and VPN fleet (Bash, crontab)

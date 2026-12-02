@@ -94,7 +94,7 @@ export const fr = {
         cards: [
           {
             title: 'Travail en équipe & collaboration',
-            text: "Bien que j'aie été autonome dans mon travail, la mise en place de nouvelles aspirations nécessitait une forte collaboration. Je m'appuyais sur les expertises de chacun : mon tech lead pour les spécificités produit, mon collègue senior pour la connaissance approfondie de la solution, et mes collègues en contact direct avec les BU France, Belgique, Espagne, Italie et Portugal pour les informations sur les chaînes de production. Avant de démarrer un nouveau développement, je prenais connaissance de l'existant auprès de l'équipe pour capitaliser sur ce qui avait déjà été fait.",
+            text: "Bien que j'aie été autonome dans mon travail, la mise en place de nouvelles aspirations nécessitait une forte collaboration. Je m'appuyais sur les expertises de chacun : mon tech lead pour les spécificités produit, mon collègue senior pour la connaissance approfondie de la solution, et mes collègues en contact direct avec les BU réparties dans 5 pays pour les informations sur les chaînes de production. Avant de démarrer un nouveau développement, je prenais connaissance de l'existant auprès de l'équipe pour capitaliser sur ce qui avait déjà été fait.",
           },
         ],
       },
@@ -126,7 +126,7 @@ export const fr = {
         date: 'Septembre 2025 — Août 2026',
         tags: ['C#', 'MSSQL', 'JavaScript', 'XML', 'Bash', 'Snowflake'],
         context:
-          "Équipe de 7 personnes réalisant de la veille concurrentielle pour plusieurs business units internationales (France, Belgique, Espagne, Italie, Portugal). L'équipe fournit les données nécessaires à la prise de décision tarifaire sur les produits et prestations.",
+          "Équipe de 7 personnes réalisant de la veille concurrentielle pour plusieurs business units internationales présentes dans 5 pays. L'équipe fournit les données nécessaires à la prise de décision tarifaire sur les produits et prestations.",
         missions: [
           'Conception et maintenance de pipelines de web scraping pour le monitoring de prix concurrentiels (C#, XML, XPath)',
           'Nettoyage et traitement des données collectées via procédures stockées SQL Server (détection de deltas)',

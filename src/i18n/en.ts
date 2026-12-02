@@ -96,7 +96,7 @@ export const en: Dictionary = {
         cards: [
           {
             title: 'Teamwork & collaboration',
-            text: 'Although I worked autonomously, setting up new scrapers required close collaboration. I relied on everyone\'s expertise: my tech lead for product specifics, my senior colleague for deep knowledge of the solution, and the colleagues in direct contact with the French, Belgian, Spanish, Italian and Portuguese business units for information on production pipelines. Before starting a new development, I checked with the team what already existed so as to build on it.',
+            text: 'Although I worked autonomously, setting up new scrapers required close collaboration. I relied on everyone\'s expertise: my tech lead for product specifics, my senior colleague for deep knowledge of the solution, and the colleagues in direct contact with the business units spread across 5 countries for information on production pipelines. Before starting a new development, I checked with the team what already existed so as to build on it.',
           },
         ],
       },
@@ -128,7 +128,7 @@ export const en: Dictionary = {
         date: 'September 2025 — August 2026',
         tags: ['C#', 'MSSQL', 'JavaScript', 'XML', 'Bash', 'Snowflake'],
         context:
-          'A team of 7 running competitive price intelligence for several international business units (France, Belgium, Spain, Italy, Portugal). The team provides the data behind pricing decisions on products and services.',
+          'A team of 7 running competitive price intelligence for several international business units across 5 countries. The team provides the data behind pricing decisions on products and services.',
         missions: [
           'Design and maintenance of web scraping pipelines for competitor price monitoring (C#, XML, XPath)',
           'Cleaning and processing of collected data through SQL Server stored procedures (delta detection)',

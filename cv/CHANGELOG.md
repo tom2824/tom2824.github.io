@@ -7,6 +7,9 @@ sous les yeux, regarde le nom du fichier ou le pied de page.
 
 Nouvelle version : `npm run cv:bump "ce qui a changé"` (puis commit).
 
+## v1.6 — 2026-12-02
+- Pays des business units remplacés par « 5 pays »
+
 ## v1.5 — 2026-12-02
 - Pricing Intel présenté comme projet personnel réalisé, plus « en cours »
 
