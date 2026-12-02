@@ -37,7 +37,7 @@ export const en: Dictionary = {
   about: {
     title: 'About',
     text1:
-      'I graduated in 2026 with a BUT Informatique, a three-year computer science degree from the IUT de Lille, and spent my final year as a work-study developer in the Pricing team at Norauto International, working on large-scale data collection and processing. I chose to continue with a MIAGE master\'s degree at the University of Lille (2026 – 2028), a two-year programme at the crossroads of computer science and management, to go deeper into software engineering and information systems. Alongside my studies I keep building: Pricing Intel, my price intelligence tool, runs in production every day. I am convinced that software is a field where you never stop learning, and that is exactly what motivates me.',
+      'I graduated in 2026 with a BUT Informatique, a three-year computer science degree from the IUT de Lille, and spent my final year as a work-study developer in the Pricing team at Norauto International, working on large-scale data collection and processing. I chose to continue with a MIAGE master\'s degree at the University of Lille (2026 – 2028), a two-year programme at the crossroads of computer science and management, to go deeper into software engineering and information systems. On the side, I built Pricing Intel, a personal price intelligence project that still runs every day. I am convinced that software is a field where you never stop learning, and that is exactly what motivates me.',
     text2:
       'Outside of code, weight training taught me discipline and consistency, video games feed my creativity and competitive spirit, and philosophy gives me perspective and sharpens my critical thinking.',
     interestsTitle: 'Interests',

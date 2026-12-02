@@ -74,7 +74,7 @@
 // ================= PROFILE =================
 #section("Profile")
 *MIAGE master's student* at the University of Lille (2026 – 2028), computer science graduate (BUT Informatique, a three-year degree) after one year as a work-study developer in the Pricing team at Norauto International: web scraping pipelines in C\#, data processing on SQL Server and Snowflake, collection automation.
-Focused on *back end, data and automation*, I also build Pricing Intel, a price intelligence tool in Java that runs in production every day.
+Focused on *back end, data and automation*, I built Pricing Intel, a personal price intelligence project in Java that still runs every day.
 
 // ================= EXPERIENCE =================
 #section("Professional experience")
@@ -102,7 +102,7 @@ Focused on *back end, data and automation*, I also build Pricing Intel, a price 
 // ================= PROJECTS =================
 #section("Projects")
 
-#entry("Pricing Intel", "personal project, in progress", "2026")[
+#entry("Pricing Intel", "personal project", "2026")[
   - Price intelligence on PC components: daily Java collection, PostgreSQL, explained strategy engine, live demo (Spring Boot, hexagonal, ADRs) — #link("https://github.com/tom2824/pricing-intel")[github.com/tom2824/pricing-intel]
 ]
 

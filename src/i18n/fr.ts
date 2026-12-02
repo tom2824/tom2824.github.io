@@ -35,7 +35,7 @@ export const fr = {
   about: {
     title: 'À propos',
     text1:
-      "Diplômé du BUT Informatique de l'IUT de Lille en 2026, j'ai effectué ma dernière année en alternance au sein de l'équipe Pricing de Norauto International, où j'ai travaillé sur la collecte et le traitement de données à grande échelle. J'ai choisi de poursuivre en master MIAGE à l'Université de Lille (2026 – 2028), à la croisée de l'informatique et de la gestion, pour approfondir l'ingénierie logicielle et les systèmes d'information. En parallèle, je continue à construire : Pricing Intel, mon outil de veille tarifaire, tourne chaque jour en production. Je suis convaincu que l'informatique est un domaine où l'on ne cesse jamais d'apprendre — et c'est ce qui me motive.",
+      "Diplômé du BUT Informatique de l'IUT de Lille en 2026, j'ai effectué ma dernière année en alternance au sein de l'équipe Pricing de Norauto International, où j'ai travaillé sur la collecte et le traitement de données à grande échelle. J'ai choisi de poursuivre en master MIAGE à l'Université de Lille (2026 – 2028), à la croisée de l'informatique et de la gestion, pour approfondir l'ingénierie logicielle et les systèmes d'information. À côté, j'ai réalisé Pricing Intel, un projet personnel d'outil de veille tarifaire, qui continue de tourner chaque jour. Je suis convaincu que l'informatique est un domaine où l'on ne cesse jamais d'apprendre — et c'est ce qui me motive.",
     text2:
       "En dehors du code, la musculation m'a enseigné la discipline et la régularité, les jeux vidéo nourrissent ma créativité et mon esprit compétitif, et la philosophie m'apporte du recul et nourrit mon esprit critique.",
     interestsTitle: "Centres d'intérêt",

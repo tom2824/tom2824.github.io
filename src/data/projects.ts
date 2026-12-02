@@ -15,7 +15,6 @@ export const PROJECTS: Project[] = [
   {
     title: 'Pricing Intel',
     date: '2026-09',
-    ongoing: true,
     tags: [
       { label: 'Java 21', icon: 'images/java.png' },
       { label: 'Spring Boot', icon: 'images/spring.svg' },

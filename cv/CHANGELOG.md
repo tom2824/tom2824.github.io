@@ -7,6 +7,9 @@ sous les yeux, regarde le nom du fichier ou le pied de page.
 
 Nouvelle version : `npm run cv:bump "ce qui a changé"` (puis commit).
 
+## v1.5 — 2026-12-02
+- Pricing Intel présenté comme projet personnel réalisé, plus « en cours »
+
 ## v1.4 — 2026-09-21
 - Master MIAGE (Université de Lille, 2026 – 2028) ajouté à la formation
 - profil et titre passés de la recherche d'un premier poste au statut d'étudiant en master

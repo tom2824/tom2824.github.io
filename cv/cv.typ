@@ -74,7 +74,7 @@
 // ================= PROFIL =================
 #section("Profil")
 Étudiant en *master MIAGE* à l'Université de Lille (2026 – 2028), diplômé du BUT Informatique après un an d'alternance dans l'équipe Pricing de Norauto International : pipelines de web scraping en C\#, traitement de données sur SQL Server et Snowflake, automatisation de la collecte.
-Orienté *back-end, données et automatisation*, je développe en parallèle Pricing Intel, un outil de veille tarifaire en Java qui tourne chaque jour en production.
+Orienté *back-end, données et automatisation*, j'ai réalisé Pricing Intel, un projet personnel d'outil de veille tarifaire en Java, qui continue de tourner chaque jour.
 
 // ================= EXPÉRIENCE =================
 #section("Expérience professionnelle")
@@ -102,7 +102,7 @@ Orienté *back-end, données et automatisation*, je développe en parallèle Pri
 // ================= PROJETS =================
 #section("Projets")
 
-#entry("Pricing Intel", "projet personnel, en cours", "2026")[
+#entry("Pricing Intel", "projet personnel", "2026")[
   - Veille tarifaire sur composants PC : collecte Java quotidienne, PostgreSQL, moteur de stratégies expliquées, démo en direct (Spring Boot, hexagonale, ADR) — #link("https://github.com/tom2824/pricing-intel")[github.com/tom2824/pricing-intel]
 ]
 
